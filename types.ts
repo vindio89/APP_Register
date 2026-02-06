@@ -1,6 +1,6 @@
 
-export type AttendanceStatus = 'present' | 'absent' | 'rehab';
-export type PlayerStatus = 'active' | 'injured' | 'inactive';
+export type PlayerStatus = 'disponible' | 'lesionado' | 'baja' | 'bloqueado';
+export type AttendanceStatus = 'presente' | 'ausente' | 'rehabilitacion' | 'none';
 
 export interface Player {
   id: string;
@@ -9,16 +9,14 @@ export interface Player {
   status: PlayerStatus;
 }
 
-export interface AttendanceRecord {
+export interface AttendanceEntry {
   playerId: string;
   status: AttendanceStatus;
 }
 
-export interface Session {
+export interface TrainingSession {
   id: string;
-  date: string;
-  title: string;
-  records: AttendanceRecord[];
+  date: string; // ISO string
+  label: string;
+  attendance: AttendanceEntry[];
 }
-
-export type View = 'dashboard' | 'new-session' | 'history' | 'players' | 'admin' | 'stats';

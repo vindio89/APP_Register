@@ -1,6 +1,5 @@
-
 {
-  "name": "Rugby Attendance Manager",
-  "description": "Una aplicación profesional para entrenadores de rugby diseñada para el pase de lista y exportación de datos a Excel.",
+  "name": "Rugby Manager Pro",
+  "description": "Gestión de asistencia y estadísticas para entrenadores de Rugby. Optimizado para uso móvil y offline.",
   "requestFramePermissions": []
 }
